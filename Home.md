@@ -1,0 +1,16 @@
+# SpeciesTreeWebserver
+
+## # Introduction
+The species tree reconstruction webserver [1] consists of a series of phylogenetic tools for estimating species trees from phylogenomic data: 1) rooting gene trees with outgroup species, 2) estimating species trees from the rooted gene trees using STAR [2], MP-EST [3], NJst methods [4], 3) bootstrap analyses for the species tree reconstruction methods (STAR, MP-EST, and NJst). 
+Install the following program:
+C++
+yum install gcc gcc-c++ autoconf automake
+ts-0.7.1.tar.gz
+phylip-3.69.tar.gz
+DendroPy-3.12.0.tar.gz
+Phybase_1.5.tar.gz
+	ape_3.0-5.tar.gz
+	gee_4.13-18.tar.gz
+	Matrix_1.0-9.tar.gz
+	nlme_3.1-104.tar.gz
+
