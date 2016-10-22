@@ -10,6 +10,8 @@ The species tree reconstruction webserver [1] consists of a series of phylogenet
     yum install gcc gcc-c++ autoconf automake
 
 
+* g77 fortran
+    yum install gcc-gfortran
 * ts-0.7.1.tar.gz
 * phylip-3.69.tar.gz
 * DendroPy-3.12.0.tar.gz
