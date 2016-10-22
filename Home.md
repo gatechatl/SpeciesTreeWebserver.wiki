@@ -24,6 +24,8 @@ For R installation
 
    ./configure --with-readline=no --with-x=no
 
+* zlib-1.2.8.tar.gz
+
 * Phybase_1.5.tar.gz
 
     R CMD INSTALL ape_3.0-5.tar.gz
