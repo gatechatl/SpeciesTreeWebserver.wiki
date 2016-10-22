@@ -27,7 +27,10 @@ For R installation
 * Phybase_1.5.tar.gz
 
     R CMD INSTALL ape_3.0-5.tar.gz
+
     R CMD INSTALL gee_4.13-18.tar.gz
+
     R CMD INSTALL Matrix_1.0-9.tar.gz
+
     R CMD INSTALL nlme_3.1-104.tar.gz
 
