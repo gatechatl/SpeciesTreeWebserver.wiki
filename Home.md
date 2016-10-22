@@ -4,7 +4,7 @@
 The species tree reconstruction webserver [1] consists of a series of phylogenetic tools for estimating species trees from phylogenomic data: 1) rooting gene trees with outgroup species, 2) estimating species trees from the rooted gene trees using STAR [2], MP-EST [3], NJst methods [4], 3) bootstrap analyses for the species tree reconstruction methods (STAR, MP-EST, and NJst). 
 
 ### Install the following program:
-C++
+* C++
 
     yum install gcc gcc-c++ autoconf automake
 
