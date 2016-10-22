@@ -25,8 +25,9 @@ For R installation
    ./configure --with-readline=no --with-x=no
 
 * Phybase_1.5.tar.gz
-  + ape_3.0-5.tar.gz
-  + gee_4.13-18.tar.gz
-  + Matrix_1.0-9.tar.gz
-  + nlme_3.1-104.tar.gz
+
+    R CMD INSTALL ape_3.0-5.tar.gz
+    R CMD INSTALL gee_4.13-18.tar.gz
+    R CMD INSTALL Matrix_1.0-9.tar.gz
+    R CMD INSTALL nlme_3.1-104.tar.gz
 
