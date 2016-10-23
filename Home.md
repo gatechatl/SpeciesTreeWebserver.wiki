@@ -20,7 +20,7 @@ The species tree reconstruction webserver [1] consists of a series of phylogenet
 * phylip-3.69.tar.gz
 * DendroPy-3.12.0.tar.gz
 
-For R installation
+For R installation (See http://pj.freefaculty.org/blog/?p=315)
 
    ./configure --with-readline=no --with-x=no
 
