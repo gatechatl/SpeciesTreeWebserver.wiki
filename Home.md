@@ -50,6 +50,12 @@ pcre-8.38.tar.gz
 
     ./configure --enable-utf8 --prefix=$HOME/packages
 
+curl-7.47.1.tar.gz
+
+    ./configure
+
+    make -j3
+
 Phybase_1.5.tar.gz
 
     R CMD INSTALL ape_3.0-5.tar.gz
