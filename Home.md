@@ -24,17 +24,17 @@ DendroPy-3.12.0.tar.gz
 
 For R installation (See http://pj.freefaculty.org/blog/?p=315)
 
-   ./configure --with-readline=no --with-x=no
+    ./configure --with-readline=no --with-x=no
 
 zlib-1.2.8.tar.gz
 
- export PATH=$HOME/packages/bin:$PATH
+    export PATH=$HOME/packages/bin:$PATH
 
- export LD_LIBRARY_PATH=$HOME/packages/lib:$LD_LIBRARY_PATH 
+    export LD_LIBRARY_PATH=$HOME/packages/lib:$LD_LIBRARY_PATH 
 
- export CFLAGS="-I$HOME/packages/include" 
+    export CFLAGS="-I$HOME/packages/include" 
 
- export LDFLAGS="-L$HOME/packages/lib" 
+    export LDFLAGS="-L$HOME/packages/lib" 
 
 bzip2-1.0.6.tar.gz
 
