@@ -60,3 +60,5 @@ Phybase_1.5.tar.gz
 
     R CMD INSTALL ape_3.5.tar.gz
 
+yum install numpy scipy python-matplotlib ipython python-pandas sympy python-nose atlas-devel
+
