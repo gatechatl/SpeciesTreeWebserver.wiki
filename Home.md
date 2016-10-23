@@ -22,7 +22,7 @@ phylip-3.69.tar.gz
 
 DendroPy-3.12.0.tar.gz
 
-For R installation (See http://pj.freefaculty.org/blog/?p=315)
+R-3.3.1.tar.gz For R installation (See http://pj.freefaculty.org/blog/?p=315)
 
     ./configure --with-readline=no --with-x=no
 
@@ -58,11 +58,5 @@ curl-7.47.1.tar.gz
 
 Phybase_1.5.tar.gz
 
-    R CMD INSTALL ape_3.0-5.tar.gz
-
-    R CMD INSTALL gee_4.13-18.tar.gz
-
-    R CMD INSTALL Matrix_1.0-9.tar.gz
-
-    R CMD INSTALL nlme_3.1-104.tar.gz
+    R CMD INSTALL ape_3.5.tar.gz
 
