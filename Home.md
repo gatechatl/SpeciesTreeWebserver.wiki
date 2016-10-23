@@ -46,6 +46,10 @@ xz-5.2.2.tar.gz
 
     make install
 
+pcre-8.38.tar.gz
+
+    ./configure --enable-utf8 --prefix=$HOME/packages
+
 Phybase_1.5.tar.gz
 
     R CMD INSTALL ape_3.0-5.tar.gz
