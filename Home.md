@@ -33,6 +33,12 @@ For R installation (See http://pj.freefaculty.org/blog/?p=315)
 
 * bzip2-1.0.6.tar.gz
 
+* xz-5.2.2.tar.gz
+
+./configure --prefix=$HOME/packages
+make -j3
+make install
+
 * Phybase_1.5.tar.gz
 
     R CMD INSTALL ape_3.0-5.tar.gz
