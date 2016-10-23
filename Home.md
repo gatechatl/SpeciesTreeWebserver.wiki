@@ -17,7 +17,9 @@ readline-devel
     yum install readline-devel
 
 ts-0.7.1.tar.gz
+
 phylip-3.69.tar.gz
+
 DendroPy-3.12.0.tar.gz
 
 For R installation (See http://pj.freefaculty.org/blog/?p=315)
@@ -27,8 +29,11 @@ For R installation (See http://pj.freefaculty.org/blog/?p=315)
 zlib-1.2.8.tar.gz
 
  export PATH=$HOME/packages/bin:$PATH
+
  export LD_LIBRARY_PATH=$HOME/packages/lib:$LD_LIBRARY_PATH 
+
  export CFLAGS="-I$HOME/packages/include" 
+
  export LDFLAGS="-L$HOME/packages/lib" 
 
 bzip2-1.0.6.tar.gz
